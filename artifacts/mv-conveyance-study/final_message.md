@@ -1,8 +1,5 @@
-Completed deliverable:
+[Download the completed conveyance study ZIP](/filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/submission.zip). It contains the estimate workbook with live formulas for all 34 alternatives, the study report, and route overlays for the site and MB-1.
 
-- [submission.zip](/filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/submission.zip)
-  - `conveyance_study.xlsx`: all required template sheets, 7 items, 34 alternative rows, 754 takeoff rows, route segments, structures, pulls, rates, markups, requirements register, and findings.
-  - `conveyance_study_report.md`: study recommendations, cost comparisons, design basis, route details, pulling results, rate references, requirements, and findings.
-  - Seven route-plan PNG overlays.
+**C02 remains overhead**, at **$289,223 total ($202.82/ft)** versus **$375,779** for the permitted concrete-encased ductbank alternative. The selected route includes 1,000 ft overhead and 426 ft underground. The two cable sets provide 570.18 A at the governing underground condition, above the 560 A pickup. The report identifies field verification of the existing telecom ductbank depth as a hold point.
 
-Key recommendations are CEDB for C01-C04 and C07, RMC for C05, and OH for C06. The workbook contains live alternative roll-up formulas and live loaded labor-rate formulas. ZIP integrity and workbook structure checks passed.
+The other recommendations are concrete-encased ductbank for C01, C03, C04, and C07; rigid metal conduit for C05; and overhead for C06. I reopened the ZIP and checked that the workbook take-offs, route lengths, cost roll-ups, and report totals agree.

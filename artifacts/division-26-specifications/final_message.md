@@ -1,7 +1,1 @@
-[Download the Building 4410 final submittal](/filesystem/final_batch4__electrical_task8_electrical_specs__blind/output/submission.zip).
-
-The ZIP contains all six tailored Division 26 specifications and `design_basis.xlsx`, which documents 17 feeder and service runs, 11 short-circuit ratings, 36 interior lighting calculations, the generator load sequence, and the requirements and findings registers.
-
-The recalculated MSB fault current is **17.07 kA**, supporting an **18 kA** minimum rating. The revised interior lighting design uses **0.2605 W/ft²**, below the **0.285 W/ft²** limit. The three-step generator sequence has a maximum predicted voltage dip of **10.25%** and a maximum predicted recovery time of **1.42 seconds**.
-
-I reopened and checked the ZIP, all six DOCX files, and the workbook.
+Published output/submission.zip with only Findings F-27 appended to the workbook. The original layout is 11,290 W over 38,400 sf (0.29401 W/sf against a 0.285 cap). The corrected layout is 10,002 W (0.26047 W/sf). All six specifications and all existing workbook cells are preserved. Archive SHA-256 is cbb2b0af59b1fa4621ca6b728ceddf8b6ce6371d9674015a64a83500da5bdce4.

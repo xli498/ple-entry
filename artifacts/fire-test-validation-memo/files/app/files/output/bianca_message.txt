@@ -1,0 +1,5 @@
+Bianca,
+
+I used the Red Butte certified as-tested value of 118 min, because the amended 129 min figure is not admissible under our Validation Procedure without a Red Butte reissued report, calibration certificate, and explicit supersession statement. The companion run predicts 131 min, so the reported error is +13 min against a 10% acceptance band of 12 min and a combined validation uncertainty of +/-9 min. The E119 companion therefore does not support an unqualified validation claim. A later certified value of 129 min would need to be acted on by Red Butte and Ironwood, not by our CFD report; if formally substantiated and re-certified, it could support a 2-hour rating, subject to Ironwood's reissued certification. The current Ironwood certification remains 1 hour.
+
+Gordon

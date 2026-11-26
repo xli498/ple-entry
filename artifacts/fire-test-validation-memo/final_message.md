@@ -1,7 +1,11 @@
-Created and verified the Word memo:
+Completed and verified the deliverables under `output/`:
 
-[CFDME-2025-041_E119_validation_memo_20251010.docx](/app/files/output/CFDME-2025-041_E119_validation_memo_20251010.docx)
+- [CFDME-2025-041_E119_validation_memo.docx](/app/files/output/CFDME-2025-041_E119_validation_memo.docx)  
+  Covers assembly identity, governing criteria and crossing times, adopted experimental value, rejection of Bianca’s amendment, validation arithmetic, uncertainty, model implications, rework status, Phase 1 impact, wildfire-claim limitations, rating authority, stamp language, and checklist disposition.
 
-Key results: the run uses the certified revC assembly; the governing single-point crossing is 131 min versus the certified 118 min. The signed error is `+13 min`, exceeding both the `±12 min` acceptance limit and `±9 min` validation uncertainty. The draft prediction stands, but the simulation cannot be called unqualifiedly validated. Bianca’s 129 min amendment is inadmissible without a reissued laboratory report and supporting calibration documentation. The largest whole-minute prediction that would pass is 129 min, with the continuous limit at 129.8 min.
+- [bianca_message.txt](/app/files/output/bianca_message.txt)  
+  Short paragraph ready to send Bianca.
 
-The memo also covers the 45 min criterion separation, the governing-point offsets, model rework and Phase 1 implications, wildfire-claim limitations, rating authority, stamp language, checklist disposition, source traceability, and a short message for Bianca.
+Key result: `D = 118 min`, `S = 131 min`, `E = +13 min`; acceptance limit `11.8 min` (reported as `12 min`), validation uncertainty `+/-9 min`. The companion does not validate because the error exceeds both limits. The certified rating remains `1 hour`; Bianca’s `129 min` figure is not admissible without the required Red Butte reissue and Ironwood recertification.
+
+Re-opened and verified both deliverables. The DOCX parses successfully, contains the required tables and conclusions, and `output/` contains only the two final deliverables.

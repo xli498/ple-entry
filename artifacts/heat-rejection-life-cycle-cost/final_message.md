@@ -1,10 +1,1 @@
-Created and verified [submission.zip](/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip).
-
-The package contains:
-
-- Three DXF schedules/layouts for CUP, ANNEX, and LAB with required layers, schedule tags, title-block revisions, and closed cell-frame outlines.
-- Three five-sheet calculation workbooks with 60 annual scenario bins totaling 8,760 hours.
-- `constraint_register.csv` with governing document/clause citations.
-- `design_basis.md` with conflict resolutions, methods, freeze determination, and governing-constraint lines.
-
-Final checks passed: ZIP integrity, required file count, workbook sheet names, scenario-hour totals, and cell-count consistency between schedules and workbooks.
+The published archive is output/submission.zip. The calibrated R4 LAB model estimated USD 289,239.38 NS against the USD 292,730 target, with 3,179,317.68 kWh and 634.062 kW peak. The tested interval midpoint MID_915 modeled USD 296,010.11 in lower central net savings. The filed LAB design is MID_915 (promote_candidate). See design_basis.md for the tested interval, distances to its boundaries, signed residuals and peak-day water balance. H14, S16 and the paper score require external verification.
