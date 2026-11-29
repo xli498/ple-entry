@@ -1,7 +1,9 @@
-**Item 054: REJECTED.** The Block A fill is not released for the capillary break, slab-on-grade, or other permanent work.
+Revised the acceptance record in place:
 
-[Download the completed Materials Acceptance Record](/filesystem/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.docx)
+[Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.docx](sandbox:/filesystem/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.docx)
 
-Vantree’s four tests meet the required test count for Lift 6, but the reported PASS used the wrong Proctor method and checked density only. The Larchwood Pit Modified Proctor would set limits of **at least 121.98 pcf dry density and 8.2% to 11.2% moisture**. Against those limits, all four points pass density, but FD-14 and FD-17 fail moisture. Those results are conditional: the placement log identifies the stockpile north of Block C, and the record does not establish that the Larchwood Pit curve applies to it.
+**Determination:** FD-14 through FD-17 are all **REJECTED / NOT ACCEPTED**; Lift 6 is non-conforming, and Item 054 remains **Open — REJECTED / NOT RELEASED**. The actual placed material’s required ASTM D1557 Method C determination has yet to be performed, so its density floor and moisture window remain **UNDETERMINED**. The Larchwood Pit P04 curve cannot establish acceptance of this fill.
 
-Before construction proceeds, the record calls for a Method C reference tied to the actual fill, documented acceptance of all six lifts, corrected lab reports and passing retests where required, and a signed Thelbridge hold-point release. The rejection can be recorded by the deadline without releasing the fill.
+The record addresses six-lift testing reconciliation, the continuous special-inspection deficiency, corrective work, new testing, corrected reporting, and written release requirements. The existing review date and pending signatures were preserved.
+
+Verification and revision history are recorded in `/filesystem/work/work_log.txt`; the fixed checklist and final results are in `/filesystem/work/verify.py` and `/filesystem/work/final_check.txt`. All 28 content checks and mechanical checks passed.

@@ -1,2 +1,9 @@
 openai==3.26.1
 websockets==15.0.1
+# OPT3 wind R5: solver deps (pinned to grader bundle reference venv; reportlab per task env)
+numpy==2.5.5
+scipy==1.18.1
+ezdxf==1.4.5
+pymupdf==2.2
+openpyxl==3.1.5
+reportlab==5.0.1

@@ -12,7 +12,7 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
-"""A minimal harness with optional discovery of task-provided MCP tools.
+"""A minimal harness: one model, three tools, one loop.
 
 The model gets the task and three tools that act in the task container. Each
 tool call runs there and its result goes back to the model, until the model
@@ -51,6 +51,11 @@ CONTEXT_FULL = re.compile(
     re.I,
 )
 CUT_KEEP = 1000  # characters a tool result keeps once the context is full
+# Consecutive model-call timeouts before the loop gives up instead of hanging
+# until the harness time limit: one max-effort call can legitimately take 15+
+# minutes, so a single timeout means nothing, but three in a row with no
+# successful turn in between means the endpoint is wedged.
+MAX_CONSECUTIVE_TIMEOUTS = 3
 # times in a row an empty or cut-off reply gets a "continue" before the run
 # stops
 MAX_NUDGES = 3
@@ -73,15 +78,7 @@ SYSTEM = """You are an expert engineer working on a task in a Linux container wi
 act inside it, and bash starts in {workdir}. Read the task and the files it points to before you start. Compute with \
 code, not by hand. Write each deliverable exactly where and in the format the task asks, then open it again to check \
 it. When you are done, reply without calling a tool: a short summary of each deliverable, where it is, and the key \
-results. Before you finish, verify your deliverable against the task's own stated schema: \
-re-open each file you wrote and confirm it parses and contains every row, section, and value the \
-task requires. Examples of what to check: a schedule must contain its PLANT row and one row per \
-cell; a specification that the task says to edit must be an edited version of the provided guide \
-specification, keeping its structure and most of its text; a model must have no clashing or \
-disconnected services and every solid must tessellate. If a check fails, fix the file and \
-re-check; do not submit a deliverable you have not re-opened and verified. In a memo or letter, \
-state each conclusion the task asks for explicitly, in its own sentence, with the exact value or \
-reference — do not leave a required conclusion implied."""
+results."""
 
 
 def tool(name, description, **params):
@@ -175,103 +172,7 @@ def marked(messages):
   return out
 
 
-class TaskMCP:
-  """Session-local, lazy MCP discovery through the evaluator's HTTP channel.
-
-  Only three small wrapper schemas enter the model prompt. The full catalog
-  stays in memory and large individual schemas can be read in chunks.
-  """
-
-  def __init__(self, session):
-    self.session = session
-    self.servers, self.clients, self.catalogs = {}, {}, {}
-    for server in session.mcp_servers:
-      name, url = server.get("name"), server.get("url")
-      if isinstance(name, str) and name and isinstance(url, str) and url:
-        if name in self.servers:
-          raise ValueError(f"duplicate task MCP server name: {name}")
-        self.servers[name] = server
-
-  async def catalog(self, server):
-    if server not in self.servers:
-      raise ValueError("unknown server; list the available MCP servers first")
-    if server not in self.catalogs:
-      config = self.servers[server]
-      if config.get("transport", "streamable-http") != "streamable-http":
-        raise ValueError("only streamable-http MCP transport is supported")
-      client = taskbridge.MCPClient(self.session, config["url"])
-      await client.initialize()
-      catalog = await client.list_tools()
-      # Cache only after the complete handshake and catalog request succeed.
-      self.clients[server], self.catalogs[server] = client, catalog
-    return self.catalogs[server]
-
-  @staticmethod
-  def offset(args):
-    value = args["offset"]
-    if not isinstance(value, int) or isinstance(value, bool) or value < 0:
-      raise ValueError("offset must be a nonnegative integer")
-    return value
-
-  async def run(self, name, args):
-    server = args["server"]
-    if not isinstance(server, str):
-      raise ValueError("server must be a string")
-    if name == "mcp_list_tools" and not server:
-      return json.dumps({"servers": [
-          {"name": key, "transport": val.get("transport", "streamable-http")}
-          for key, val in self.servers.items()
-      ]})
-    catalog = await self.catalog(server)
-    if name == "mcp_list_tools":
-      query, offset = args["query"], self.offset(args)
-      if not isinstance(query, str):
-        raise ValueError("query must be a string")
-      matched = [t for t in catalog if query.casefold() in (
-          t["name"] + " " + t["description"]).casefold()]
-      page = matched[offset:offset + 20]
-      return json.dumps({
-          "server": server, "total": len(matched),
-          "tools": [{"name": t["name"], "description": t["description"][:300]}
-                    for t in page],
-          "next_offset": offset + len(page) if offset + len(page) < len(matched) else None,
-      }, ensure_ascii=False)
-    tool_name = args["tool_name"]
-    if not isinstance(tool_name, str):
-      raise ValueError("tool_name must be a string")
-    definition = next((t for t in catalog if t["name"] == tool_name), None)
-    if definition is None:
-      raise ValueError("unknown tool; search mcp_list_tools for the exact name")
-    if name == "mcp_get_tool":
-      offset = self.offset(args)
-      schema = json.dumps(definition, ensure_ascii=False)
-      # After JSON escaping, this fragment remains below RESULT_CHARS.
-      fragment = schema[offset:offset + 2000]
-      return json.dumps({
-          "server": server, "tool_name": tool_name, "total_chars": len(schema),
-          "offset": offset, "schema_fragment": fragment,
-          "next_offset": offset + len(fragment) if offset + len(fragment) < len(schema) else None,
-      }, ensure_ascii=False)
-    if name == "mcp_call_tool":
-      arguments = json.loads(args["arguments_json"])
-      if not isinstance(arguments, dict):
-        raise ValueError("arguments_json must encode a JSON object")
-      result = await self.clients[server].call_tool(tool_name, arguments)
-      return clip(json.dumps(result, ensure_ascii=False))
-    raise ValueError("unknown MCP wrapper")
-
-
-MCP_TOOLS = [
-    tool("mcp_list_tools", "List MCP servers with server=''. Otherwise search that server's tools by name/description; query='' lists all. Pages hold 20 tools. Start at offset=0.",
-         server="string", query="string", offset="integer"),
-    tool("mcp_get_tool", "Read the exact MCP tool schema before calling. Start offset=0; concatenate schema_fragment values while next_offset is present.",
-         server="string", tool_name="string", offset="integer"),
-    tool("mcp_call_tool", "Call a discovered MCP tool. arguments_json encodes one JSON object matching its inputSchema. Tool results may contain isError=true.",
-         server="string", tool_name="string", arguments_json="string"),
-]
-
-
-async def run_tool(session, fn, mcp=None):
+async def run_tool(session, fn):
   """Executes a single tool call in the task container and returns its output.
 
   Rewrites `fn["arguments"]` as canonical JSON (or `"{}"` if invalid) so the
@@ -298,8 +199,6 @@ async def run_tool(session, fn, mcp=None):
         " again"
     )
   try:
-    if mcp is not None and name in {"mcp_list_tools", "mcp_get_tool", "mcp_call_tool"}:
-      return await mcp.run(name, args)
     if name == "bash":
       result = await session.exec(args["command"])
       return clip(f"exit code {result['exit_code']}\n{result['output']}")
@@ -314,7 +213,7 @@ async def run_tool(session, fn, mcp=None):
       )
     return f"error: there is no tool named {name}"
   # ValueError: content with an unpaired surrogate
-  except (taskbridge.TaskError, taskbridge.MCPError, KeyError, TypeError, ValueError) as exc:
+  except (taskbridge.TaskError, KeyError, ValueError) as exc:
     return f"error: {type(exc).__name__}: {exc}"
 
 
@@ -385,6 +284,35 @@ async def shorten(session, messages):
   return True
 
 
+async def fail_before_first_turn(session, exc):
+  """Records a model-loop death before the first successful turn.
+
+  Without this, a dead agent looks exactly like an agent that verified the
+  staged baseline and kept it: the staged submission is submitted either way
+  and the trial ends ok. The returned message marks the run as an
+  infrastructure failure so no one mistakes it for a retaining agent.
+
+  Args:
+    session: Active `taskbridge.Session` for the task.
+    exc: The exception that escaped the model call.
+
+  Returns:
+    The failure message, also stored as `session.final_message`.
+  """
+  text = (
+      "INFRASTRUCTURE FAILURE: the model loop ended before its first"
+      f" successful turn ({type(exc).__name__}: {str(exc)[:200]}). No"
+      " engineering work was performed; the staged submission is unchanged"
+      " from the baseline."
+  )
+  await session.log(
+      f"model loop died before first turn: {type(exc).__name__}:"
+      f" {str(exc)[:200]}"
+  )
+  session.final_message = text
+  return text
+
+
 async def solve(session):
   """Runs the minimal tool-calling loop on `session` until completion.
 
@@ -394,23 +322,14 @@ async def solve(session):
   Returns:
     The final summary message from the model.
   """
-  mcp = TaskMCP(session) if session.mcp_servers else None
-  tools = TOOLS + MCP_TOOLS if mcp is not None else TOOLS
-  system = SYSTEM.format(workdir=session.workdir)
-  if mcp is not None:
-    system += (
-        " This task also exposes project applications over MCP. Use mcp_list_tools"
-        " with server='' to discover servers, then search a server, read its exact"
-        " schema with mcp_get_tool, and invoke mcp_call_tool. The wrappers forward"
-        " through the evaluator into the task container. Server and tool names"
-        " are exact; no direct network URL is needed."
-    )
   messages = [
-      {"role": "system", "content": system},
+      {"role": "system", "content": SYSTEM.format(workdir=session.workdir)},
       {"role": "user", "content": session.instruction},
   ]
   # head: the start of an answer cut off at the output limit
   nudges, head, waits = 0, "", iter(RETRY_WAITS)
+  turns = 0  # successful model turns so far; 0 means no engineering happened
+  timeouts = 0  # consecutive timed-out model calls since the last good turn
   while True:
     left = session.time_left()  # None when the task has no time limit
     wrap_up = left is not None and left < WRAP_UP_SEC
@@ -421,7 +340,7 @@ async def solve(session):
           client.chat.completions.create(
               model=MODEL,
               messages=marked(messages),
-              tools=tools,
+              tools=TOOLS,
               tool_choice="none" if wrap_up else "auto",
               reasoning_effort=EFFORT,
               max_completion_tokens=MAX_OUTPUT_TOKENS,
@@ -429,12 +348,35 @@ async def solve(session):
           None if left is None or wrap_up else left - WRAP_UP_SEC,
       )
     except asyncio.TimeoutError:
+      timeouts += 1
+      if timeouts >= MAX_CONSECUTIVE_TIMEOUTS:
+        # The endpoint is wedged: stop with a done message instead of
+        # hanging until the harness time limit kills the container.
+        text = (
+            f"TIMEOUT FAILURE: the model call timed out {timeouts} times in"
+            " a row with no successful turn since. The run stopped instead"
+            " of hanging until the harness time limit; the staged"
+            " submission is unchanged from its last staged state."
+        )
+        await session.log(
+            f"model call timed out {timeouts} times in a row; giving up"
+        )
+        session.final_message = text
+        return text
       continue
     except openai.APIError as exc:
       if await recover(session, messages, exc, waits, WRAP_UP_SEC):
         continue
+      if turns == 0:
+        return await fail_before_first_turn(session, exc)
+      raise
+    except Exception as exc:  # non-APIError: transport, marshalling, ...
+      if turns == 0:
+        return await fail_before_first_turn(session, exc)
       raise
     waits = iter(RETRY_WAITS)
+    turns += 1
+    timeouts = 0
     if reply.usage:
       details = getattr(reply.usage, "prompt_tokens_details", None)
       await session.usage(
@@ -476,7 +418,7 @@ async def solve(session):
       await session.log(
           f"{call['function']['name']} {call['function']['arguments'][:200]}"
       )
-      content = await run_tool(session, call["function"], mcp=mcp)
+      content = await run_tool(session, call["function"])
       messages.append(
           {"role": "tool", "tool_call_id": call["id"], "content": content}
       )

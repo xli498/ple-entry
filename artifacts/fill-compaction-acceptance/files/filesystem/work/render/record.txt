@@ -1,0 +1,348 @@
+THELBRIDGE PROJECT MANAGEMENT SERVICES
+500 South High Street, Suite 720, Columbus, OH 43215 | (614) 555-0125 | thelbridgepm.com
+
+
+MATERIALS ACCEPTANCE RECORD
+To: Adrian Vance, Project Engineer / Thelbridge verification signatory; Rachel
+Marlbeck, University Program Director
+From: Adrian Vance, Thelbridge Project Management Services — issuing verification
+signatory (materials / QA review by Karen Tarbray)
+Date: 07/17/2026
+Subject: Birchwood Village Expansion, Package A | Item 054 | Block A slab-on-grade fill
+
+
+1. Purpose
+REJECTED / NOT RELEASED — Item 054 remains Open. This record determines whether
+SF-26-0708 supports acceptance of Lift 6, Block A slab-on-grade structural fill, and release of
+the affected six-lift pad (grids B–G / 1–5). It records the current rejection and the evidence,
+correction, review and written release required before construction over the fill. The
+07/20/2026 deadline is not a basis for acceptance.
+
+2. Documents Reviewed
+DIRECTLY INSPECTED IN THIS RUN — under /filesystem/Birchwood/PackageA/:
+03_Specifications/Spec_312000_Earth_Moving_Rev3.pdf (03/06/2026, pp. 1–6);
+04_Materials/Field_Density_Report_SF-26-0708.pdf (tested 07/08/2026, issued 07/09/2026, pp.
+1–2), Proctor_D1557_PackageA_Structural_Fill.pdf (VMT-25-0918-P04, 09/18/2025, pp. 1–4),
+and Proctor_D698_Phase1_Borrow.pdf (VMT-2024-0403-P1B, 04/03/2024, pp. 1–3).
+DIRECTLY INSPECTED IN THIS RUN — 06_Submittals_RFI/RFI_Log_PackageA.xlsx, Log;
+00_Program/Thelbridge_Verification_Register_PkgA.xlsx, REGISTER (including row 14 Item
+012 and row 56 Item 054), REVIEWER ASSIGNMENTS and SCHEDULE;
+05_Field/Fill_Placement_Records_BlockB.xlsx, Cover and Notes;
+02_Structural/Design_Basis_Memorandum_Rev2.pdf, Section 2;
+07_Correspondence/20260706_Marlbeck_Verification_Directive.eml and
+20260714_Kendrow_Pour_Readiness_Level3.eml. Block B records establish Block B facts only,
+not Block A placement or acceptance.
+INHERITED / UNAVAILABLE ORIGINALS — Seven evidence groups remain unavailable as
+verified original evidence for this review: standalone RFI 065/079/125 replies; TPM-25-079 and
+its gradation retest; original template DOCX; original baseline results.json; FDR-BA-01 through
+FDR-BA-05; Block A placement record RB-FPR-BA-2026 (the claimed Block A attachment); and
+TPM-26-063. Original gauge/operator QA attachments are also not in hand. RFI Log entries
+were inspected, not the standalone replies. R1 run results are distinct from the unavailable
+original baseline results.json and are not a substitute for it.
+This record follows the Thelbridge Materials Acceptance Record template structure: To, From,
+Date, Subject, then Purpose, Documents Reviewed, Basis of Review, Findings, and Conclusion
+and Recommendation. The original template DOCX was unavailable and its actual file was not
+reviewed. The staged record supplies the house structure. Facts labeled inherited from R1
+retain their source locators; no unavailable original, attachment, signature or approval is
+claimed as directly reviewed or supplied here.
+
+3. Basis of Review
+DETERMINATION AND LIMITS — The ASTM D1557 Method C determination required for the
+material actually placed at FD-14 through FD-17 has yet to be performed. The density floor
+and moisture window under Specification Section 31 20 00 Article 3.4.B remain
+UNDETERMINED on the present project record. Both limits depend on Method C values for
+this placed material. There is no established laboratory acceptance basis for this fill and
+therefore no numerical limits can presently be produced for these locations.
+Governing rule at EACH location: dry density ≥ 0.95 × the actual material’s ASTM D1557
+Method C maximum dry density, AND moisture between that same determination’s optimum
+minus 1 and plus 2 percentage points, inclusive. Articles 3.4.B and 3.4.D require BOTH criteria
+
+                                                                                  PACKAGE A | ITEM 054 | 1
+independently at every location; density alone, moisture alone or averaging cannot establish
+acceptance. Actual-material percent compaction = 100 × measured dry density / actual-
+material maximum dry density; moisture deviation = measured moisture minus that
+determination’s optimum. Both derived quantities remain UNDETERMINED here.
+Laboratory reference and source controls — Article 1.2.A.1 cites ASTM D698 for historical
+borrow characterization only and excludes it as the acceptance basis for Package A structural
+fill. Article 1.2.A.2 names ASTM D1557 as the governing laboratory reference for Package A
+structural fill. Article 2.1.D requires the Laboratory to determine maximum dry density and
+optimum moisture by ASTM D1557 Method C for each source and each material change prior
+to placement. Articles 1.4.C and 3.4.D bind the acceptance denominators to the material
+actually placed at each test location. This source needs its own determination; a package-wide
+reference does not supply it. Articles 1.3.E and 1.5.A reinforce actual-material characterization
+and preplacement source, laboratory and procedure submittals.
+Material requirements — Articles 2.1.A–C require SM or SW-SM structural fill, no more than
+12% passing No. 200, plasticity index no greater than 6, and exclusion of organics, frozen soil,
+debris and particles larger than 3 inches. Compliance of the actual Block A material must be
+established independently; P04’s sample characteristics cannot characterize it.
+Reporting, sequencing and correction — Article 3.7.B requires per-location actual-material
+Method C maximum dry density and optimum, field dry density and moisture, percent
+compaction, moisture deviation and accept/reject disposition against Article 3.4.B, with reports
+within 24 hours. A next-day issue date alone cannot verify the 24-hour interval without times.
+Articles 1.6 and 3.2 require witnessed proof roll and written subgrade acceptance before
+placement and acceptance of each lift before the next. Article 3.7.C requires rework as
+required by Article 3.4.C before another lift is placed when reporting denominators do not
+correspond to the actual material, independently of a numerical exceedance. Article 3.4.C
+requires scarification, moisture conditioning and recompaction or removal/replacement, and
+retesting for both criteria; isolated results cannot be averaged.
+
+4. Findings
+Actual placed source — According to RB-FPR-BA-2026, Cover and Note 4, the structural fill
+placed in the Block A slab-on-grade pad was drawn from the stockpile north of Block C; this
+fact is carried from R1's source locator, and the original record was not reverified in this run.
+Different source, not a linkage option — P04 Section 2 identifies Sample ID LWP-PA-SF-2025-
+01; Borrow Source “Larchwood Pit — Package A structural fill”; Source Address Larchwood
+Pit, Franklin County, Ohio; Sample Type “Bulk grab, five-point composite from stockpile face”.
+That stockpile face belongs to the Larchwood sample description, not the stockpile north of
+Block C. P04’s Method C values of 128.4 pcf maximum dry density and 9.2% optimum apply to
+Larchwood Pit material only. Its SM / SW-SM classification, 9.4% passing No. 200 and
+nonplastic fines describe that tested sample, not the actual Block A fill. Block B Cover and
+Note 3 identify Larchwood Pit and P04 for Block B only. Larchwood Pit and the stockpile north
+of Block C are different sources; the Larchwood curve cannot establish acceptance of this pad.
+Neither Wexford Ridge nor Larchwood Pit is the source of the placed Block A material.
+Item 012 source-and-date chain — REGISTER row 14 references “Proctor D1557 — Package A
+Structural Fill” and comments “Modified Proctor D1557 result for Package A structural fill
+borrow — confirm density and moisture.” Item 012 closed on 09/22/2025. Its referred report is
+P04 on Larchwood Pit material alone, as verified in P04 Section 2. Its closure predates RFI
+079’s 10/10/2025 approval of the stockpile north of Block C. Item 012’s scope is limited to the
+Larchwood Pit borrow; its generic Package A title cannot extend its laboratory reference to the
+later approved Block C stockpile or this Block A fill.
+RFI 079 condition — The Log conditionally approved reuse of the stockpile north of Block C,
+closing RFI 079 on 10/10/2025 with the exact response: “Approved subject to gradation retest;
+see letter TPM-25-079”. The required gradation retest remains outstanding in the project
+record; neither the retest nor TPM-25-079 is available. A Closed RFI does not demonstrate
+discharge of the gradation condition or a Method C determination on the actual fill. RFI 125
+remains open pending a written response on SF-26-0708’s moisture interpretation.
+Wrong-reference numbers — Using the wrong P04 reference would produce 0.95 × 128.4 =
+121.98 pcf (about 122.0 pcf), and 9.2% minus 1 to plus 2 percentage points = 8.2%–11.2%.
+These are numbers produced by a wrong reference, NOT acceptance limits for FD-14 through
+
+                                                                        PACKAGE A | ITEM 054 | 2
+FD-17. They are not applied here, even contingently, and cannot be used to evaluate any of the
+four points.
+Current point determination — The ASTM D1557 Method C determination required for the
+material actually placed at FD-14 through FD-17 has yet to be performed. The Article 3.4.B
+density floor AND moisture window remain UNDETERMINED. All four locations are
+REJECTED / NOT ACCEPTED on the current record because that actual-material
+determination is missing; this is not a finding that any measured value fails an established
+numerical limit. No point has been evaluated as satisfying either acceptance check.
+Point record: all tests 07/08/2026, Lift 6, El. 748.6 ft; individual test times not reported (SF-26-
+0708 Section 5). UNDETERMINED in either combined cell applies to both quantities. MDD
+means maximum dry density.
+ Test / Grid      Dry density   Water (%)    Actual-      Density          Moisture          Actual-       Current
+                  (pcf)                      material     floor (pcf)      window (%)        material      disposition
+                                             Method C                                        compaction
+                                             MDD /                                           / moisture
+                                             optimum                                         deviation
+ FD-14 / B-3      124.8         6.1          UNDETER      UNDETER          UNDETER           UNDETER       REJECTED /
+                                             MINED        MINED            MINED             MINED         NOT
+                                                                                                           ACCEPTED
+ FD-15 / D-5      123.5         9.8          UNDETER      UNDETER          UNDETER           UNDETER       REJECTED /
+                                             MINED        MINED            MINED             MINED         NOT
+                                                                                                           ACCEPTED
+ FD-16 / F-4      122.9         10.4         UNDETER      UNDETER          UNDETER           UNDETER       REJECTED /
+                                             MINED        MINED            MINED             MINED         NOT
+                                                                                                           ACCEPTED
+ FD-17 / G-2      126.1         5.8          UNDETER      UNDETER          UNDETER           UNDETER       REJECTED /
+                                             MINED        MINED            MINED             MINED         NOT
+                                                                                                           ACCEPTED
+Issued report history, not this review’s determination — SF-26-0708 Section 3 computed
+percent compaction using 118.6 pcf from ASTM D698 Method A, VMT-2024-0403-P1B, on the
+Phase 1 Wexford Ridge borrow (12.1% optimum). Section 4 stated a density-only requirement
+of 95 percent of the reference maximum dry density. Section 6 dispositioned all four locations
+FD-14 through FD-17 as PASS. These are the issued report’s historical findings only, expressly
+separate from this review’s rejection of all four points. The report’s density-only PASS does not
+establish compliance with Article 3.4.B; neither its method nor its source supplies the actual-
+material denominators.
+Established lift non-conformance — Lift 6 covered by SF-26-0708 is non-conforming under
+Article 3.7.C because the reported acceptance denominators do not correspond to the material
+actually placed. The denominator mismatch is a non-conformance in its own right,
+independently of any measured point exceeding a limit. Article 3.7.C requires rework as
+required by Article 3.4.C before another lift is placed. Substitution of the existing P04 curve
+cannot cure it.
+Field method and QA observations — SF-26-0708 Sections 1–2 report ASTM D6938 direct
+transmission, 6-in probe depth, 60-second counts, Troxler 3440 S/N 34-047162, calibration
+02/06/2026 and same-day pretest standardization within tolerance (density count 2,478;
+moisture count 738). These observations do not establish materials acceptance or
+full-depth/shift coverage. Obtain original gauge calibration/standardization support and
+operator J. Rennick’s current radiation training and D6938 competency under Article 1.4.B.
+Article 1.2.A names ASTM D2216 as the moisture referee and ASTM D2937 as an alternate
+density method only with written SEOR permission.
+Six-lift reconciliation — The following placement schedule, footprint B–G / 1–5, area 11,400 sf
+per lift, production 07:00–17:00 on each placement date, approximate 8 in loose / 7.2 in
+compacted thickness and Lifts 1–5 test counts are inherited from R1’s Block A source locator
+through the staged record, not reverified; RB-FPR-BA-2026 and FDR-BA-01 through FDR-
+BA-05 originals are unavailable. Placement dates do not establish actual test dates, point
+times, grids, attendance or probe settings. Lift 6 grids and readings are directly reported in
+SF-26-0708; four readings do not establish the full shift or pad’s represented scope. Do not
+substitute Block B records.
+ Lift / placement date    Production / lab     Test record / grid       Actual test date /        Loose / compacted
+ Top El. (ft)             (site time)          location /               time                      thickness; probe
+                                               represented scope                                  comparison
+ 1 / 06/22/2026           R1: 07:00–17:00      R1: FDR-BA-01, 3         Test date                 R1: 8 in loose / ~7.2
+ 745.6                    Lab attendance       reported; original       UNKNOWN; point            in compacted; probe
+
+                                                                                         PACKAGE A | ITEM 054 | 3
+                    UNKNOWN            unavailable. Point     times UNKNOWN        UNKNOWN; full-
+                                       grids UNKNOWN;                              depth representation
+                                       represented                                 unproved
+                                       area/time/depth
+                                       unverified.
+ 2 / 06/23/2026     R1: 07:00–17:00    R1: FDR-BA-02, 3       Test date            R1: 8 in loose / ~7.2
+ 746.2              Lab attendance     reported; original     UNKNOWN; point       in compacted; probe
+                    UNKNOWN            unavailable. Point     times UNKNOWN        UNKNOWN; full-
+                                       grids UNKNOWN;                              depth representation
+                                       represented                                 unproved
+                                       area/time/depth
+                                       unverified.
+ 3 / 06/25/2026     R1: 07:00–17:00    R1: FDR-BA-03, 3       Test date            R1: 8 in loose / ~7.2
+ 746.8              Lab attendance     reported; original     UNKNOWN; point       in compacted; probe
+                    UNKNOWN            unavailable. Point     times UNKNOWN        UNKNOWN; full-
+                                       grids UNKNOWN;                              depth representation
+                                       represented                                 unproved
+                                       area/time/depth
+                                       unverified.
+ 4 / 06/26/2026     R1: 07:00–17:00    R1: FDR-BA-04, 3       Test date            R1: 8 in loose / ~7.2
+ 747.4              Lab attendance     reported; original     UNKNOWN; point       in compacted; probe
+                    UNKNOWN            unavailable. Point     times UNKNOWN        UNKNOWN; full-
+                                       grids UNKNOWN;                              depth representation
+                                       represented                                 unproved
+                                       area/time/depth
+                                       unverified.
+ 5 / 06/30/2026     R1: 07:00–17:00    R1: FDR-BA-05, 3       Test date            R1: 8 in loose / ~7.2
+ 748.0              Lab attendance     reported; original     UNKNOWN; point       in compacted; probe
+                    UNKNOWN            unavailable. Point     times UNKNOWN        UNKNOWN; full-
+                                       grids UNKNOWN;                              depth representation
+                                       represented                                 unproved
+                                       area/time/depth
+                                       unverified.
+ 6 / 07/08/2026     R1: 07:00–17:00    SF: 4 points: FD-14    07/08/2026;          R1: 8 in loose / ~7.2
+ 748.6              Lab 07:15–11:30    B-3; FD-15 D-5;        individual point     in compacted; 6-in
+                    (SF)               FD-16 F-4; FD-17       times not reported   probe (SF); full-
+                                       G-2. Specific points                        depth representation
+                                       only; full                                  unproved
+                                       pad/shift/depth
+                                       unproved.
+Frequency: Rev.3 branch — Articles 3.4.B and 3.7.A.1 require one test per 5,000 sf per lift and
+at least three tests per lift: max(3, ceil(11,400/5,000)) = 3 points per lift. On the reported
+counts, Specification Section 31 20 00’s field density testing frequency was nominally satisfied
+on EACH lift: three each on Lifts 1–5 and four on Lift 6, 19 reported versus 18 required.
+Counts and area for Lifts 1–5 remain inherited, with originals unavailable. This affirmative
+nominal frequency finding does not establish materials acceptance, sequencing, represented
+scope or continuous special inspection.
+Frequency: separate unresolved RFI 065 branch — Raised 09/16/2025 and closed 09/22/2025,
+the Log response is exactly: “One test per 500 sf per lift, plus one at each transition — per
+Spec 31 20 00”. If that RFI remains independently applicable, ceil(11,400/500) = 23 points per
+lift plus applicable transition points; the reported counts fall short. Neither automatic
+supersession nor independent binding effect is assumed. Obtain written applicability
+resolution. The hold remains under either branch.
+Separate code finding: continuous special inspection — Design Basis Memorandum Rev.2
+Section 2 names “Ohio Building Code (2024 edition, adopting IBC 2021 with Ohio
+amendments) — governing building code as adopted by the State of Ohio” and provides that
+the more stringent provision governs an inconsistency with a referenced consensus standard
+unless an Ohio amendment expressly modifies it. This adopted-code text was directly
+inspected. The supplied code basis for this review is IBC 2021 Section 1705.6, Table 1705.6:
+verification of proper materials, densities, and lift thicknesses during placement and
+compaction of compacted fill requires continuous special inspection. This code requirement is
+separate from Section 31 20 00 density test frequency.
+The adopted building code requires continuous special inspection during placement and
+compaction of the Block A structural fill. The Laboratory's 07/08/2026 attendance from 07:15
+to 11:30 for density testing does not satisfy that continuous special inspection requirement.
+The production shift 07:00–17:00 is inherited from R1’s unavailable Block A log. The recorded
+
+                                                                             PACKAGE A | ITEM 054 | 4
+intervals outside that attendance are 07:00–07:15 and 11:30–17:00 (the latter 5 hours 30
+minutes). Require contemporaneous special-inspection evidence for placement/compaction of
+all six lifts and written disposition of the deficiency by the responsible Engineer. Extra point
+counts alone cannot establish continuous special inspection, and subsequent investigation
+cannot retrospectively prove it.
+Supporting thickness question — The inherited compacted thickness of about 7.2 in and
+reported 6-in Lift 6 probe differ by 1.2 in. This is a representativeness question, not proof that
+exactly 1.2 in failed or automatic invalidation of every reading. Earlier probe settings are
+UNKNOWN. Seek original matched records or Engineer-approved investigation/full-depth or
+test-section verification representative of the material, thickness, moisture conditioning,
+equipment and pass pattern. Such work cannot supply the missing Method C determination or
+retrospectively prove continuous inspection; the missing actual-material determination and
+established non-conformance remain the primary acceptance defects.
+Subgrade before placement — According to the Block A placement record and TPM-26-063
+(06/18/2026), the subgrade beneath the Block A slab-on-grade pad was proof-rolled in the
+Laboratory's presence and accepted in writing before the first lift was placed; this fact is
+carried from R1's source locator, and the original records were not reverified in this run.
+Other inherited placement observations, not reverified — R1’s unavailable Block A placement-
+log/source locators report a 06/19/2026 witnessed test strip establishing six drum passes with
+pneumatic follow-pass at 8 in loose; production six or seven drum passes and four follow
+passes; and Lift 5 moisture rework near E-4. Obtain qualifying test-strip density/moisture
+results, proof-roll written acceptance TPM-26-063, approved placement procedure, prior-lift
+acceptances and rework retests under Articles 1.5, 1.6, 3.2–3.4 and 3.7. Verify overlapping
+pass patterns, the 12-in general loose-lift limit and 6-in loose lifts with hand-operated
+equipment adjacent to walls, columns and utilities; do not infer compliance from these
+inherited observations.
+
+5. Conclusion and Recommendation
+REJECTED / NOT RELEASED. The ASTM D1557 Method C determination required for the
+material actually placed at FD-14 through FD-17 has yet to be performed. The Article 3.4.B
+density floor and moisture window remain UNDETERMINED, with no established laboratory
+acceptance basis and no numerical limits presently available for these locations. FD-14, FD-15,
+FD-16 and FD-17 are all REJECTED / NOT ACCEPTED. Lift 6 is non-conforming under Article
+3.7.C because its reporting denominators do not correspond to the placed material. Reject
+SF-26-0708 as final acceptance evidence; the affected Block A slab-on-grade fill is NOT
+RELEASED.
+Required new determination — A NEW ASTM D1557 Method C determination on
+representative material actually placed in this pad is required BEFORE FD-14 through FD-17
+can be evaluated. This requirement is unconditional, not dependent on a later gradation
+difference or an attempt to confirm P04. Rowan Bay shall provide access and source/lift
+traceability. Vantree, the Owner’s Laboratory, shall sample/test the actual material under the
+appropriate written engineering plan, with separate determinations for distinct sources or
+material changes. Obtain the outstanding RFI 079 gradation retest and TPM-25-079. New
+testing does not retroactively satisfy Article 2.1.D’s prior-to-placement requirement: record the
+sequencing deficiency and obtain written Engineer disposition.
+Corrected reporting and corrective work — Vantree shall reissue SF-26-0708 against that
+NEW actual-placed-material ASTM D1557 Method C determination, not existing Larchwood Pit
+P04. The corrected report must identify source/sample, new maximum dry density and
+optimum, resulting Article 3.4.B density floor and moisture window, measured values, actual-
+material percent compaction and moisture deviations, and both-criteria dispositions at each
+location. These are FUTURE report requirements; this current record leaves limits and derived
+values UNDETERMINED and all four locations rejected. Address Lift 6’s established Article
+3.7.C non-conformance by rework as Article 3.4.C requires, with affected scope and written
+disposition. Scarify, moisture-condition and recompact or remove/replace as directed, at
+Rowan Bay’s expense; retest reworked areas for BOTH criteria before acceptance. Corrective
+scope is not restricted to FD-14 and FD-17 using the rejected P04 comparison.
+Reconcile, investigate and re-review — Obtain matched originals for all six lifts, actual test
+dates/times, grid/zone, elevation, thickness, probe depth, frequency and represented scope;
+
+                                                                          PACKAGE A | ITEM 054 | 5
+prior-lift acceptances, qualifying test-strip evidence, original gauge/operator QA and rework
+retests. Resolve RFI 065 applicability and RFI 125 moisture interpretation in writing. Obtain
+special-inspection evidence and written disposition of its deficiency, and the Engineer-
+approved supporting investigation/full-depth verification where needed. Do not substitute top-
+lift tests for buried-lift evidence. Protect fill and rework/retest disturbed or softened areas
+under Article 3.8. Karen Tarbray shall separately re-review materials/QA after the required
+new determination, correction, compliant both-criteria retesting, inspection and evidence
+review, with necessary written Engineer dispositions complete.
+Open status and construction hold — Item 054’s register status remains Open and its materials
+disposition remains REJECTED / NOT RELEASED. It remains outstanding at its 07/20/2026
+due date and must be reported to the Owner in writing as open on that date; no closed status
+is recommended. Construction over this fill may proceed ONLY AFTER a new ASTM D1557
+Method C determination on the material actually placed is obtained AND the fill is accepted
+under Article 3.4.B, with necessary correction, testing, inspection, evidence review and written
+release complete. No further fill, capillary break, slab or other permanent work may proceed
+before written release. The 07/14 readiness notice and 07/22 schedule are not release
+authorization.
+Release responsibility — Karen Tarbray retains the separate materials/QA review
+responsibility. Adrian Vance, Thelbridge’s verification signatory and issuer identified in the
+From field, is responsible for signing the verification and issuing the written hold-point release
+on Thelbridge letterhead only after required review and disposition. No signature or release is
+issued on their behalf by this record.
+Adrian Vance — Thelbridge verification signatory / issuing officer; signature: PENDING
+Karen Tarbray — separate Materials / QA Reviewer; review/signature: PENDING
+Written hold-point release approval/date: PENDING
+EVIDENCE STATUS: Direct inspection refers only to the records listed in Documents
+Reviewed. Inherited from R1 identifies retained facts with unavailable source originals, not
+direct review in this run. This review does not supply missing records or approvals. All current
+point dispositions remain REJECTED / NOT ACCEPTED.
+
+
+
+
+                                                                         PACKAGE A | ITEM 054 | 6
+

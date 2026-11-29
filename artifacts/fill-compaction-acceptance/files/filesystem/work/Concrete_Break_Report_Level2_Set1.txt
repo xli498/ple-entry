@@ -1,0 +1,57 @@
+                                                     3210 Refugee Road                                     Services                                                                           Licensed in:
+        VANTREE                                      Columbus, Ohio 43232                                  Concrete & Aggregate Testing                                                       Ohio • Indiana • Kentucky
+     MATERIALS TESTING, LLC                          Office: (614) 555-0217                                Soils & Geotechnical Testing                                                       Pennsylvania • West Virginia
+            Construction Materials                   vantreetesting.com                                    Special Inspections (IBC Ch. 17)
+      Geotechnical • Special Inspections
+
+ www.vantreetesting.com                                            Concrete Cylinder Compressive Strength Test (ASTM C39)
+                     PROJECT AND CLIENT INFORMATION                                                                CONCRETE / TICKET INFORMATION                                              LABORATORY INFORMATION
+           PROJECT NAME: Birchwood Village — Package A                                                   CONCRETE SUPPLIER: Haldenbrook Ready-Mix, LLC                                            DATE ISSUED: 07/06/2026
+               REPORT NO: VMT-BV-26-101                                                                                       MIX ID: 03-CD-A                                                 PLACEMENT SET: Set 1
+     PROJECT LOCATION: 1802 Larchwood Avenue, Columbus, OH 43210                                        DESIGN STRENGTH (f'c): 5,000 psi @ 28 days                                                LABORATORY: Vantree Materials Testing
+          OWNER / CLIENT: Thornbury State University — Office of Capital Programs                             SPEC REFERENCE: Spec 03 30 00 §3.7 (ACI 318-19 §26.12.3.1)                     CONTRACTED TO: Owner (Thornbury State U.)
+             OWNER'S REP: Thelbridge Project Management Services                                     POUR CARD / TICKET LOG: CPR-L2-2026                                               RESPONSIBLE ENGINEER: Talia Brennard, PE
+       STRUCTURAL EOR: Calloway Braddock Structural Engineers, LLC                                      DATE CAST / SAMPLED: 05/18/2026                                                     FIELD TECHNICIAN: ACI Grade I, Field Testing
+     SAMPLED LOCATION: Level-2 slab (podium level)                                                  SAMPLING / MOLDING STD: ASTM C31 (field-molded, standard cure)                            LAB TECHNICIAN: ACI Strength Testing Tech.
+             CONTRACTOR: Rowan Bay Constructors, Inc.                                            COMP. STRENGTH TEST STD: ASTM C39                                                           TICKET/POUR REF: CPR-L2-2026
+
+                                                        LABORATORY AND FIELD TESTING PERFORMED BY VANTREE MATERIALS TESTING, LLC
+        FIELD TEST RESULTS                     PROJECT SPECIFICATIONS (Mix 03-CD-A)                                     Noted Additives / Cement Info                                          Laboratory Unit Weight
+         Slump (in): 5.25                              Specified f'c (28-day): 5,000 psi           Cement: Type I/II Portland, 20% slag replacement.
+                                                                                                                                                                                         Cylinder Tested: L2-01A-1
+   Air Content (%): 6.2                                   W/C Ratio (max): 0.40                    Aggregate: Normal-weight, 0.75 in nom. max.                                    Weight of Cylinder (lbs): 8.17
+ Ambient Temp (°F): 71                                                Cement: Type I/II + 20% slag Admixtures: Mid-range water reducer; AEA                                            Unit Weight (pcf): 146.1
+Concrete Temp (°F): 74                                   Coarse Aggregate: 0.75 in nominal         dosed to 6 ± 1.5% air. No field water added.                                      Cylinder Mold Type: Single-use plastic
+  Unit Weight (pcf): 146.1                               Target Slump / Air: 5 ± 1 in / 6 ± 1.5 % Notes: Placed per Spec 03 30 00 Art. 3.7.                                             Transport to Lab: 05/19/2026
+
+                    Cylinder             Date             Type of Cure         Cylinder     Cylinder                Area              Test Age           Date             Load              Strength         Fracture
+                      ID #             Received           (Lab / Field)      Diameter (in) Height (in)            (sq. in.)            (Days)           Tested             (lb)               (psi)            Type
+
+                      L2-01A-1        05/19/2026               Lab                6.00             12.00            28.27               28          06/15/2026            150,962             5,340              2
+
+                      L2-01A-2        05/19/2026               Lab                6.00             12.00            28.27               28          06/15/2026            154,920             5,480              2
+
+
+
+
+                                                                                                                                       28-day TEST AVERAGE                152,941             5,410
+Cylinders molded per ASTM C31; compressive strength per ASTM C39. Cylinder nominal diameter 6.00 in; cross-sectional area 28.27 sq. in. Fracture types per ASTM C39 Fig. 2: (1) Cone, (2) Cone & Split, (3) Cone & Shear, (4) Sh
+                               REMARKS | CURING & HANDLING | DISTRIBUTION                                                                                           FRACTURE TYPES (ASTM C39, Fig. 2)
+
+                 Curing Method: Standard, per ASTM C31
+        Initial Curing (0–48 hr): Insulated curing box, temperature-controlled per ASTM C31 §10.1.2
+    Min / Max Field Temp (°F): 63.4 / 78.2
+              Final Curing (Lab): Temperature-controlled water bath, 73 ± 3 °F, per ASTM C31 §10.2                                                  1              2               3               4            5               6
+                                                                                                                                                   Cone          Cone /        Cone /             Shear      Columnar         Pointed
+            Cylinder Mold Type: Single-use plastic                                                                                                                Split        Shear
+ Remarks / Comments:
+ The two cylinders comprising this strength test were cast from a single sample of concrete delivered to the Level-2 podium slab on
+ 05/18/2026, per pour card / ticket log CPR-L2-2026. Cylinders were molded and cured per ASTM C31; compressive strength was
+ determined per ASTM C39. Per ACI 318-19 §26.12.3.1 and Spec 03 30 00 Art. 3.7, a strength test is the average of at least two
+ cylinders of the same sample tested at 28 days; the 28-day TEST AVERAGE of 5,410 psi is that strength test result. No 7-day
+ cylinder was cast for this set. This report relates only to the cylinders identified above.
+                                                                                                                                                 Talia Brennard
+                                                                                                                                             Talia Brennard, PE — Testing-Lab Engineer
+ Distribution:R. Marlbeck (TSU-Owner); A. Vance (Thelbridge-Owner's Rep); K. Tarbray (Thelbridge-QA);                                        Vantree Materials Testing, LLC
+              G. Nash, PE (Calloway Braddock-EOR); S. Kendrow (Rowan Bay-Contractor); File VMT-BV-26-101                                     tbrennard@vantreetesting.com | (614) 555-0217 x306                  Report Date: 07/06/2026
+

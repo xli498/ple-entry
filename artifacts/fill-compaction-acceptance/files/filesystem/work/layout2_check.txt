@@ -1,0 +1,30 @@
+[00] actual Method C yet to be performed: OK
+[01] undetermined both limits: OK
+[02] all points rejected: OK
+[03] new determination before evaluation: OK
+[04] 012 closing date: OK
+[05] 012 separate scope check: OK
+[06] 079 exact conditional approval: OK
+[07] 079 missing evidence: OK
+[08] each source/change prior: OK
+[09] actual material denominators: OK
+[10] source distinction: OK
+[11] reissue new curve: OK
+[12] 3.7.C independent non-conformance: OK
+[13] D698 historical: OK
+[14] D1557 governs: OK
+[15] issued reference: OK
+[16] issued section4: OK
+[17] issued historical PASS: OK
+[18] both independent: OK
+[19] 054 open: OK
+[20] Block A R1 source: OK
+[21] frequency nominal and separate: OK
+[22] subgrade inherited: OK
+[23] construction both conditions: OK
+[24] exact saved path: OK
+[25] template and header: OK
+[26] due date owner open: OK
+[27] continuous special inspection separate: OK
+Mechanical checks OK; document XML parts inspected: word/document.xml, word/styles.xml, word/numbering.xml, word/footnotes.xml, word/endnotes.xml, word/settings.xml, word/comments.xml, word/fontTable.xml, word/footer1.xml
+FINAL SIZE 19265 MD5 a98d7183e72b015bf0d18d4fadd87000
