@@ -29,9 +29,9 @@ did not take part in solving.
 
 ## Results (dev set, 29 tasks)
 
-- Scored 27 of 29 tasks. Total reward **11.639841**; mean over the 27 scored
-  tasks **0.431105** (0.401374 if the two unmeasured tasks count as zero).
-- Best task: `data-center-site-model`, 1.0. Median: 0.341667. Two tasks
+- Scored 27 of 29 tasks. Total reward **12.89179**; mean over the 27 scored
+  tasks **0.477474** (0.444544 if the two unmeasured tasks count as zero).
+- Best tasks: `data-center-site-model` and `fill-compaction-acceptance`, 1.0. Median: 0.342857. Two tasks
   scored 0.0.
 - The two solar tasks (`solar-supplemental-review`,
   `solar-witness-test-package`) are unmeasured: their task environment image
