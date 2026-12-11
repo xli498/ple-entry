@@ -1,11 +1,14 @@
-Created and verified [output/submission.zip](/filesystem/final_batch4__electrical_task17_ec_0205_d100__blind/output/submission.zip).
+Delivered `/filesystem/final_batch4__electrical_task17_ec_0205_d100__blind/output/submission.zip` with exactly:
 
-The archive contains:
+- `takeoff.csv` — 15 positive marks, **242 devices**
+- `locations.csv` — reconciled sheet, bay and condition totals
+- `bom.csv` — attribution and purchase rows for 18 catalogue items
+- `register.csv` — all 23 requirement clauses
+- `basis.md` — counting rules, assemblies, issue hierarchy, exclusions and procurement basis
 
-- `takeoff.csv`: 17 legend type marks, including zero-quantity `R8` and `F6`
-- `locations.csv`: 48 sheet/type/condition rows
-- `bom.csv`: 105 attribution rows and 16 purchase rows with spare stock and carton rounding
-- `register.csv`: all 23 criteria clauses
-- `basis.md`: counting, issue, unresolved-symbol, condition, assembly, pricing, and stock basis
+**Attribution basket:** $17,943.21  
+**Separate purchase extensions:** $20,686.75
 
-Key results: 194 scheduled devices, basket total `$10,725.41`, and a valid ZIP archive confirmed with `unzip -t`.
+ZIP-content checks passed: 15/15 mark counts, 35/35 sheet totals, 31/31 condition pairs and selected assemblies; zero off-grid rows, invalid counts or line-arithmetic errors.
+
+Working ledger, reconciliation log and validation report are in `work/`. The basis flags repeated-detail registration ambiguity and the unpriced wet-rated hardware/substitution scope.

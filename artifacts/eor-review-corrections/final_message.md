@@ -1,10 +1,12 @@
-Created and verified the final deliverable:
+Completed and reopened **`/filesystem/dc_structural__eor_revision__blind/output/submission.zip`**.
 
-- [submission.zip](/filesystem/dc_structural__eor_revision__blind/output/submission.zip)
-- Contains exactly the required seven top-level files.
-- 34 review comments documented across BP-2 and BP-3.
-- BP-2 issued as Amendment 0003 with 6 bundles and a recomputed cost of `$91,789.26`.
-- BP-3 issued as a pre-advertisement reissue with 6 bundles and a recomputed cost of `$87,579.60`.
-- Bundle sizes were checked against the 50 MB limit.
-- Design basis contains exactly one fenced JSON block.
-- Constraint register contains 29 registered requirements.
+The archive contains exactly seven top-level deliverables:
+- **design_basis.md** — Twelve unique VOID IDs, corrected audits and incorporated scope, and reconciled ledgers.
+- **disposition_register.csv** — Both BP-3 directives set to VOID; EOR-2-021’s superseded provenance documented; both earlier elevated closures corrected.
+- **continuation_sheet.md** — Amendment 0003 paired with the exact package filename `74213Amend0003dwg.pdf`; BP-3 statement preserved.
+- **sheet_index.csv**, **issue_plan.csv**, **revision_log.csv** — Preserved from R3.
+- **constraint_register.xlsx** — All 89 existing requirement rows preserved.
+
+**Verified results:** 34 unique disposition rows; six VOID IDs per package; five bundles; one day of delay. Source-supported costs are **$57,659.67 for BP-2** and **$46,053.20 for BP-3**, totaling **$103,712.87**.
+
+Independent saved-ZIP checks passed. Professional signatures, reviewer backchecks and construction-cost evidence remain documented release hold points.

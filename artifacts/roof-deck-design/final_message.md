@@ -1,8 +1,8 @@
-The four deliverables are packaged in [output/submission.zip](/filesystem/final_batch4__structural_task7_roof_deck_design__blind/output/submission.zip).
+Created and checked `/filesystem/final_batch4__structural_task7_roof_deck_design__blind/output/submission.zip`, containing exactly:
 
-- `deck_design.xlsx` schedules 42,192 sf of 18-gage deck in two attachment zones and reports the gravity, uplift, and diaphragm checks. The estimated installed cost is **$233,066**.
-- `roof_deck_plan.dxf` shows the framing, openings, and 13 zone rectangles in project grid feet. The rectangles were checked against the workbook.
-- `constraint_register.xlsx` records 68 requirements and their governing sources.
-- `design_basis.md` explains document precedence, the snow and seismic load bases, and the attachment zoning.
+- **deck_design.xlsx** — retained the staged R1 design: 42,192 sf, 13 rectangles, two zones, 17,832 support fasteners and 8,456 sidelap connectors.
+- **roof_deck_plan.dxf** — retained geometry; independently checked rectangle agreement, zone-label placement, framing and IFC opening outlines.
+- **constraint_register.xlsx** — preserved all original rows and added separate, source-specific geometry and opening-exclusion requirements.
+- **design_basis.md** — documented independent checks, cost ledger, rejected alternatives and blind-verification limitations.
 
-The model classified the diaphragm as semi-rigid. It calculated **1.12 in of diaphragm deformation relative to the frame lines** and **55.3 kip of amplified X collector demand** against the 58 kip splice limit. Total roof movement was larger than 1.60 in, so the design basis flags the deflection-limit interpretation for EOR confirmation before release.
+The register-only fallback remains the final design at **$233,066.24**. Independent checks passed. The reconstructed optimistic cost relaxation was **$178,390.74**, above the scoring reference; its discrepancy from the supplied floor is explicitly disclosed. No native verifier result is claimed.

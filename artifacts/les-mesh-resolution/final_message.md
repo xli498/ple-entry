@@ -1,5 +1,7 @@
-Saved the [Word note for Marguerite](/filesystem/CFDME-2025-041_resolution_note_revA.docx). No new simulations were run.
+Saved the two-page Word note at:
 
-**Item 4 stays open.** The fine study grid’s nominal index is **7.52** using the **0.50 m** background spacing and the archived **3.76 m** plume scale. That is within the **5–10** band, but the locally refined **0.125 m** cells give an index of about **30**, and the archive does not establish which spacing represents the buoyancy-dominated region. The site adjustment would increase the plume scale slightly without changing that conclusion.
+[CFDME-2025-041_resolution_note_revA.docx](./CFDME-2025-041_resolution_note_revA.docx)
 
-The **84%** resolved-energy figure is from the fluid-only study’s plume-axis probe, not the production mesh. The archive does not identify the sampled cell or confirm the averaging window. To close the item, recover the mesh or probe evidence needed to demonstrate an accepted criterion, document it in the report’s Verification section, and have Marguerite confirm whether one demonstrated criterion is sufficient for the intended use.
+The corrected finding is **D* = 3.74 m**, **dx = 0.125 m**, and **D*/dx = 29.9**: the **5–10 plume band is not met**. Resolution acceptance rests on the recorded **0.84 resolved-TKE fraction alone**, without an escalation or denominator ruling from Marguerite.
+
+**Item 4 remains open** pending confirmation of the actual LES SGS closure, recording it in the required setup memo, and correcting the report’s Verification body. No new simulation is required.

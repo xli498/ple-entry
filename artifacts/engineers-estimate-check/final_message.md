@@ -1,3 +1,8 @@
-The corrected Section 2 subtotal is **$1,305,829**, an increase of **$28,895**. The revised Phase 3 performance bond, rounded up to the next $1,000, is **$5,386,000**.
+Saved the revised memo at **`Correspondence/Client/Memo_to_Callaway_2026-10-31.docx`**, preserving the recipient, date, signature block and line-by-line tables.
 
-The [memo to Callaway](/filesystem/Correspondence/Client/Memo_to_Callaway_2026-10-31.docx) is dated 10/31/2026 and ready for your signature. It includes the line-by-line reconciliation, drawing references, and the items that need resolution before release. No other estimate section was changed, and nothing was sent to the broker.
+- **Corrected Section 2 subtotal:** $1,303,717.70
+- **Increase from issued estimate:** $26,783.70
+- **Revised rounded performance bond:** $5,384,000 under Section 12.02
+- Retained the **$58,200 Type G inlet allowance** and flagged the unmatched maintenance ramp with **no amount added**.
+
+Saved the independent arithmetic checks, document acceptance review and missing-evidence record in **`Correspondence/Client/BUILD_NOTE.md`**. Missing evidence includes the standalone SD-305 drawing, S-15 structure classification, certain basin takeoffs and alternate-pricing approvals.

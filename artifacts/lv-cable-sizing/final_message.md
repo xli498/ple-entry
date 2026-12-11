@@ -1,11 +1,7 @@
-Completed and verified `/filesystem/electrical__lv_cable_sizing__blind/output/submission.zip`.
+  Completed the five-file package at **`/filesystem/electrical__lv_cable_sizing__blind/output/submission.zip`**.
 
-The package contains:
+The submitted selection retains the uniform-conductor design: no alternatives were adopted. Installed cost is **USD 150,637.22** (material USD 96,947.38; labor USD 53,689.84). The package contains 32 circuit rows, 126 register requirements including R-126, and the three required calculation workbook sheets.
 
-- `wire_schedule.csv`: all 32 circuits, with conductor selections, EGCs, routes, ampacity, voltage-drop, and duct data.
-- `E-621_wire_schedule.dxf`: title-blocked schedule sheet with circuit and conductor annotations.
-- `calc_book.xlsx`: front-sheet parameters, duct assignments, and detailed cost ledger.
-- `design_basis.md`: JSON-fronted engineering narrative covering codes, environment, voltage drop, ducts, thermal effects, materials, and cost.
-- `constraint_register.xlsx`: 125 traced compliance requirements.
+Independent checks confirmed ZIP membership and CRCs, CSV/DXF circuit and conductor agreement, route lengths, voltage-drop calculations and cumulative paths, ampacity comparisons, workbook ledger reconciliation, JSON parsing, and the J1/J2/J3 evidence quotes. The reduced-tail alternatives remain unselected: adapter identity, listing and price are not recorded, and the frozen schedule format cannot represent segmented conductors.
 
-Key results: selected package cost is `$150,637.22`, conductor length is `40,888 ft`, the 6% conductor quantity discount applies, five large conductor sizes are used, and all three duct-bank assignments are documented. The archive passed ZIP integrity and cross-file checks.
+**Offline grade not run**; no verifier or scoring oracle was available.
